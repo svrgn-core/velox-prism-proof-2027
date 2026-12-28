@@ -1,6 +1,6 @@
-# Velox Prism — Synthetic Audit Proof Sample
+# Prism Verify — Synthetic Audit Proof Sample
 
-- Baseline reference: `Umbrella-Corporation` @ `d18cc6e` (tag `v3.1-baseline`)
+- Baseline reference: `v3.1-baseline` (commit `d18cc6e`)
 - Dataset status: Synthetic / dummy fixture only (no customer logs, no PII)
 - Scope note: Deterministic local metric comparison and redaction proof — not a SOC2, ISO, or GDPR certification.
 
