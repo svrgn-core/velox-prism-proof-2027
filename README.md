@@ -22,7 +22,8 @@ Zero-cloud audit, diff, and integrity verification built around baseline `v3.1-b
 
 ## Proof Sample
 
-- Synthetic sample & scope notes: `./PROOF_REPORT_SAMPLE.md`
+- Synthetic sample & scope notes: [PROOF_REPORT_SAMPLE.md](./PROOF_REPORT_SAMPLE.md)
+- Zero-cloud architecture & honest limits: [SECURITY_AND_ZERO_CLOUD.md](./SECURITY_AND_ZERO_CLOUD.md)
 - Baseline reference: `v3.1-baseline` (commit `d18cc6e`)
 
 ## Honest Limits
